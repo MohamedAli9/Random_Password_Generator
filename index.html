@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <title>Password Generator</title>
+  </head>
+  <body>
+    <header>
+      <h1>Password Generator</h1>
+      <p>Create strong, random passwords instantly.</p>
+    </header>
+
+    <section id="first-section">
+      <h3>Password length</h3>
+      <div>
+        <p>Choose length</p>
+        <p id="numOfCharacters">24 characters</p>
+      </div>
+      <input type="range" id="passLength" min="0" max="24" value="0" />
+    </section>
+
+    <section id="second-section">
+      <h3>Character options</h3>
+      <div>
+        <div>
+          <input type="checkbox" id="lowercase" name="lowercase" />
+          <label for="lowercase">Lowercase</label> <br />
+          <input type="checkbox" id="numbers" name="numbers" />
+          <label for="numbers">Numbers</label>
+        </div>
+        <div>
+          <input type="checkbox" id="uppercase" name="uppercase" />
+          <label for="uppercase">Uppercase</label> <br />
+          <input type="checkbox" id="Symbols" name="Symbols" />
+          <label for="Symbols">Symbols</label>
+        </div>
+      </div>
+      <button id="generateButton">Generate Passwords</button>
+    </section>
+
+    <section id="third-section">
+      <h3>Your passwords</h3>
+
+      <div class="password-display-spot">
+        <p>Password Option 1</p>
+        <div class="inner-div">
+          <h3 class="displayArea" id="displayArea1">Your random password</h3>
+          <button class="copy-btn" id="first-btn">
+            <i class="fa-solid fa-copy"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="password-display-spot">
+        <p>Password Option 2</p>
+        <div class="inner-div">
+          <h3 class="displayArea" id="displayArea2">Your random password</h3>
+          <button class="copy-btn" id="second-btn">
+            <i class="fa-solid fa-copy"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="index.js"></script>
+</html>
