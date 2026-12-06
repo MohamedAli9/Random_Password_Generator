@@ -76,6 +76,7 @@ input {
   padding: 16px 6px;
   width: 100%;
   font-size: larger;
+  font-weight: bold;
   border-radius: 12px;
   margin-top: 16px;
   cursor: pointer;
